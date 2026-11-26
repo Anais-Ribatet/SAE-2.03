@@ -32,12 +32,23 @@ Ce projet est la création d'une application web de type plateforme de streaming
 ## 🏗️ Architecture du projet
 
 ```text
-SAE2.03-Nom/
+Site-SAE203/
+├── DocumentationBD/      # Base de donnée
+├── index.html/           # Liens d'accès
+├── style.css/
 ├── app/                  # Application côté utilisateur
 │   ├── index.html
 │   ├── component/        # Composants UI (Movie, MovieDetail, NavBar...)
 │   └── data/             # Requêtes HTTP vers le serveur (fetch)
 ├── admin/                # Back-office côté administrateur
+│   ├── index.html
+│   ├── component/
+│   └── data/
+├── appSurprise/          # Version colorée du site
+│   ├── index.html
+│   ├── component/
+│   └── data/
+├── adminSurprise/
 │   ├── index.html
 │   ├── component/
 │   └── data/
